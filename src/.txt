@@ -1,0 +1,11 @@
+
+  const [notes, setNotes] = useState([]);
+  const [currpage, setcurrPage] = useState(1);
+  const [postperPage, setpostperPage] = useState(5);
+
+
+  const lastpostindex=currpage*postperPagePage
+  const firstpostinddex=lastpostindex-postperPage
+
+
+const currpost=notes.slice(firstpostinddex, lastpostindex)
